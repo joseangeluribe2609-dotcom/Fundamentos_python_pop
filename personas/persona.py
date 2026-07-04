@@ -3,8 +3,8 @@ from mamiferos.mamifero import Mamifero
 class Persona(Mamifero):
     def __init__(self, nombre, edad, especie="Homo sapiens", tipo_piel="Piel con pelo", habitad="Habitat desconocido", gestacion=9, profesion=""):
 
-     super().__init__(nombre, edad, especie, tipo_piel, habitad, gestacion)
-    self
+    super().__init__(nombre, edad, especie, tipo_piel, habitad, gestacion)
+    self.profesion = profesion
 
 
     def alimentarse(self):

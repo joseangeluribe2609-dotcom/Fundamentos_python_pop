@@ -1,4 +1,4 @@
-from seres_vivos.ser_vivos import SerVivo
+from seres_vivos.ser_vivo import SerVivo
 from mamiferos.mamifero import Mamifero
 from personas.persona import Persona
 
